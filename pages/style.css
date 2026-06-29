@@ -11,7 +11,7 @@
     box-sizing: border-box;
 }
 body {
-    font-family: 'inter','source serif 4','segoe UI', 'Arial', 'sans-serif';
+    font-family:'Inter',sans-serif;
     font-size:large;
     background-color: var(--light-color);
     color: var(--dark-color);

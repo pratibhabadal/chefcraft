@@ -15,37 +15,68 @@
             padding: 0;
             box-sizing: border-box;
         }
-
         body {
             font-family: 'Inter', sans-serif;
-            background: #fefcf9;
-            color: #2c3e3e;
-            line-height: 1.5;
+            background: #f8f9fa;
+            color: #1e3a3a;
+            line-height: 1.6;
             padding: 40px 20px;
             min-height: 100vh;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
         }
 
+.navbar {
+    background-color: #9f2a3a; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.navbar h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 24px;
+    font-family: 'Inter', sans-serif;
+}
+.navbar nav {
+    display: flex;
+    gap: 20px;
+}
+.navbar nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+.navbar nav a:hover {
+    color: #fbd3d7;
+}
+        
         .container {
             max-width: 1200px;
-            margin: 0 auto;
+            margin: 40px auto;
+            padding: 0 20px;
         }
-
-        /* Share panel - standalone component */
         .share-panel {
-            background: #f3efe9;
+            background: #cb8277;
             border-radius: 40px;
             padding: 48px 40px;
             display: grid;
             grid-template-columns: 1fr 1.2fr;
             gap: 48px;
             align-items: center;
-            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.8);
         }
+        .share-left{
+            background: linear-gradient(rgba(159, 42, 58, 0,9), rgba(183, 42, 42, 0.957));
 
-        /* left side - content */
+        }
         .share-left h3 {
             font-family: 'Source Serif 4', serif;
             font-size: 2.5rem;
@@ -54,18 +85,15 @@
             margin-bottom: 20px;
             line-height: 1.2;
         }
-
         .share-left p {
             font-size: 1.2rem;
-            color: #2d5a5a;
+            color: #555555;
             margin-bottom: 32px;
             max-width: 450px;
         }
-
         .feature-list {
             list-style: none;
         }
-
         .feature-list li {
             margin-bottom: 20px;
             font-weight: 500;
@@ -74,39 +102,32 @@
             gap: 12px;
             font-size: 1.1rem;
         }
-
         .feature-list i {
             color: #e07f5a;
             font-size: 1.4rem;
             width: 32px;
             text-align: center;
         }
-
-        /* right side - form */
         .share-form {
             background: white;
             padding: 40px;
             border-radius: 36px;
             box-shadow: 0 20px 30px -12px rgba(0,0,0,0.08);
         }
-
         .share-form h3 {
             font-family: 'Source Serif 4', serif;
             font-size: 2rem;
             color: #1e3a3a;
             margin-bottom: 8px;
         }
-
         .form-subtitle {
             color: #608080;
             margin-bottom: 28px;
             font-size: 1rem;
         }
-
         .form-group {
             margin-bottom: 22px;
         }
-
         .form-group label {
             font-weight: 600;
             display: block;
@@ -114,13 +135,11 @@
             color: #1a3a3a;
             font-size: 0.95rem;
         }
-
         .form-group label i {
             color: #e07f5a;
             margin-right: 8px;
             width: 20px;
         }
-
         .form-group input,
         .form-group textarea,
         .form-group select {
@@ -133,7 +152,6 @@
             background: #fefcf9;
             transition: all 0.2s;
         }
-
         .form-group input:focus,
         .form-group textarea:focus,
         .form-group select:focus {
@@ -141,40 +159,32 @@
             border-color: #e07f5a;
             background: white;
         }
-
         .form-group textarea {
             border-radius: 24px;
             resize: vertical;
             min-height: 80px;
         }
-
-        /* ingredient section */
         .ingredient-section {
             margin-bottom: 22px;
         }
-
         .ingredient-section label {
             font-weight: 600;
             display: block;
             margin-bottom: 12px;
             color: #1a3a3a;
         }
-
         .ingredient-section label i {
             color: #e07f5a;
             margin-right: 8px;
         }
-
         #ingredientContainer {
             margin-bottom: 10px;
         }
-
         .ingredient-row {
             display: flex;
             gap: 10px;
             margin-bottom: 12px;
         }
-
         .ingredient-row input {
             flex: 1;
             padding: 14px 20px;
@@ -184,12 +194,10 @@
             font-size: 1rem;
             background: #fefcf9;
         }
-
         .ingredient-row input:focus {
             outline: none;
             border-color: #e07f5a;
         }
-
         .add-btn {
             background: #e07f5a;
             color: white;
@@ -205,11 +213,9 @@
             align-items: center;
             justify-content: center;
         }
-
         .add-btn:hover {
             background: #c95f38;
         }
-
         .remove-btn {
             background: #e2d6cb;
             color: #4a3f38;
@@ -256,8 +262,6 @@
         .btn-primary i {
             font-size: 1.2rem;
         }
-
-        /* success message */
         .success-message {
             background: #e6f2ef;
             border-radius: 30px;
@@ -286,8 +290,6 @@
                 transform: translateY(0);
             }
         }
-
-        /* responsive */
         @media (max-width: 900px) {
             .share-panel {
                 grid-template-columns: 1fr;
@@ -325,10 +327,16 @@
     </style>
 </head>
 <body>
+    <header class ="navbar">
+        <h1>chefcraft</h1>
+        <nav>
+        <a href="../pages/home.html">Home</a>
+        <a href="../pages/menu.html">Menu </a>
+        <a href="shareyours.html">shareyours</a>
+    </nav>
+    </header>
     <div class="container">
-        <!-- Share Your Family Favorite Component -->
         <div class="share-panel">
-            <!-- Left side: inspirational content -->
             <div class="share-left">
                 <h3>share your family favorite</h3>
                 <p>join thousands of home cooks — submit your trusted recipe and inspire others</p>
@@ -351,41 +359,24 @@
                     </li>
                 </ul>
             </div>
-
-            <!-- Right side: submission form -->
             <div class="share-form">
                 <h3>add your recipe</h3>
                 <div class="form-subtitle">we'd love to feature your cooking</div>
 
                 <form id="shareFamilyRecipe">
-                    <!-- Recipe title -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-pen"></i> recipe title *</label>
-                        <input type="text" id="recipeTitle" placeholder="e.g. Grandma's Sunday Roast" required>
+                        <input type="text" id="recipeTitle" placeholder="e.g. simple and easy pancake" required>
                     </div>
-
-                    <!-- Short description -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-note-sticky"></i> short description</label>
                         <textarea id="recipeDescription" rows="2" placeholder="what makes this recipe special?"></textarea>
                     </div>
 
-                    <!-- Category dropdown -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-tag"></i> category</label>
-                        <select id="recipeCategory">
-                            <option value="dinner">dinner & mains</option>
-                            <option value="quick">quick & easy</option>
-                            <option value="budget">budget-friendly</option>
-                            <option value="one-pan">one-pan meals</option>
-                            <option value="family">family favorites</option>
-                            <option value="dessert">desserts & baking</option>
-                            <option value="freezer">freezer friendly</option>
-                            <option value="soup">soups & stews</option>
-                        </select>
+                        <textarea id="recipeDescription" rows="2" placeholder="what kind of food you want to make?"></textarea>
                     </div>
-
-                    <!-- Ingredients (dynamic) -->
                     <div class="ingredient-section">
                         <label><i class="fa-regular fa-carrot"></i> ingredients *</label>
                         <div id="ingredientContainer">
@@ -398,31 +389,25 @@
                         </div>
                         <small style="color: #608080; margin-left: 5px;">click + to add more ingredients</small>
                     </div>
-
-                    <!-- Instructions -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-list-check"></i> instructions</label>
                         <textarea id="recipeInstructions" rows="4" placeholder="step by step..."></textarea>
                     </div>
 
-                    <!-- Prep time (optional) -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-clock"></i> prep & cook time</label>
                         <input type="text" id="cookTime" placeholder="e.g. 30 minutes">
                     </div>
 
-                    <!-- Your name -->
                     <div class="form-group">
                         <label><i class="fa-regular fa-user"></i> your name *</label>
                         <input type="text" id="chefName" placeholder="e.g. Nicole M." required>
                     </div>
 
-                    <!-- Submit button -->
                     <button type="submit" class="btn-primary">
                         <i class="fa-regular fa-share-from-square"></i> share recipe
                     </button>
 
-                    <!-- Success message (hidden by default) -->
                     <div id="successMessage" class="success-message" style="display: none;">
                         <i class="fa-regular fa-circle-check"></i>
                         <span>thank you! your recipe has been shared with our community</span>
@@ -433,14 +418,13 @@
     </div>
 
     <script>
-        (function() {
-            // Get DOM elements
+        (function() 
             const ingredientContainer = document.getElementById('ingredientContainer');
             const addBtn = document.getElementById('addIngredientBtn');
             const form = document.getElementById('shareFamilyRecipe');
             const successMsg = document.getElementById('successMessage');
 
-            // Function to add new ingredient row
+    
             function addIngredientRow() {
                 const row = document.createElement('div');
                 row.className = 'ingredient-row';
@@ -451,7 +435,7 @@
                     </button>
                 `;
 
-                // Add remove functionality to the minus button
+                
                 const removeBtn = row.querySelector('.remove-btn');
                 removeBtn.addEventListener('click', function() {
                     row.remove();
@@ -460,25 +444,20 @@
                 ingredientContainer.appendChild(row);
             }
 
-            // Add ingredient row when plus button is clicked
+            
             addBtn.addEventListener('click', function(e) {
                 e.preventDefault();
                 addIngredientRow();
             });
 
-            // Handle form submission
             form.addEventListener('submit', function(e) {
                 e.preventDefault();
-
-                // Get form values
                 const title = document.getElementById('recipeTitle').value.trim();
                 const description = document.getElementById('recipeDescription').value.trim();
                 const category = document.getElementById('recipeCategory').value;
                 const instructions = document.getElementById('recipeInstructions').value.trim();
                 const cookTime = document.getElementById('cookTime').value.trim();
                 const chefName = document.getElementById('chefName').value.trim();
-
-                // Get all ingredients
                 const ingredientInputs = document.querySelectorAll('.ingredientInput');
                 const ingredients = [];
                 ingredientInputs.forEach(input => {
@@ -487,7 +466,6 @@
                     }
                 });
 
-                // Validation
                 if (!title) {
                     alert('Please enter a recipe title');
                     return;
@@ -502,8 +480,6 @@
                     alert('Please enter your name');
                     return;
                 }
-
-                // Create recipe object (you can send this to a server)
                 const recipeData = {
                     title: title,
                     description: description || 'A family favorite recipe',
@@ -515,17 +491,12 @@
                     date: new Date().toLocaleDateString()
                 };
 
-                // Log to console (for demo purposes)
                 console.log('Recipe shared successfully:', recipeData);
 
-                // Show success message
                 successMsg.style.display = 'flex';
 
-                // Reset form after 2 seconds and hide message
                 setTimeout(() => {
                     form.reset();
-                    
-                    // Reset ingredient container to single row
                     ingredientContainer.innerHTML = `
                         <div class="ingredient-row">
                             <input type="text" class="ingredientInput" placeholder="e.g. 2 cups flour" required>
@@ -535,20 +506,17 @@
                         </div>
                     `;
                     
-                    // Re-attach event listener to new add button
                     document.getElementById('addIngredientBtn').addEventListener('click', function(e) {
                         e.preventDefault();
                         addIngredientRow();
                     });
 
-                    // Hide success message
                     setTimeout(() => {
                         successMsg.style.display = 'none';
                     }, 2000);
                 }, 2000);
             });
 
-            // Add keyboard support for Enter key in ingredient fields
             ingredientContainer.addEventListener('keypress', function(e) {
                 if (e.key === 'Enter' && e.target.classList.contains('ingredientInput')) {
                     e.preventDefault();
