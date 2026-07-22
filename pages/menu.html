@@ -1,56 +1,207 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Food Website | Menu</title>
-<link rel="stylesheet" href="hello.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chefcraft | Menu Directory</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial,sans-serif;
+            background:#f8f9fa;
+            color:#333;
+        }
+
+        .navbar{
+            background:#8b0000;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 40px;
+        }
+
+        .navbar h1{
+            font-size:28px;
+        }
+
+        .navbar nav a{
+            color:white;
+            text-decoration:none;
+            margin-left:20px;
+            font-weight:bold;
+        }
+
+        .navbar nav a:hover{
+            text-decoration:underline;
+        }
+
+        main{
+            max-width:1100px;
+            margin:2rem auto;
+            padding:0 1rem;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:30px;
+            color:#8b0000;
+            font-size:32px;
+        }
+        .recipe-list{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.recipe-card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+    transition:.3s;
+    text-align:center;
+}
+
+.recipe-card:hover{
+    transform:translateY(-5px);
+}
+
+.recipe-card a{
+    text-decoration:none;
+    color:#8b0000;
+    display:block;
+}
+
+.recipe-image{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.recipe-card h3{
+    padding:15px;
+    font-size:20px;
+}
+
+        footer{
+            margin-top:40px;
+            background:#8b0000;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
 </head>
+
 <body>
+
 <header class="navbar">
-<h1>Menu</h1>
+    <h1>Chefcraft</h1>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="menu.html">Menu</a>
+    </nav>
 </header>
-<section class="grid">
-<div class="card">
+<main>
+
+<h2 class="section-title">Traditional Nepalese Recipe Directory</h2>
+<div class="recipe-list">
+
+<div class="recipe-card">
+<a href="AluSadheko.html">
+<img src="../assets/images/AluSadheko.jpg" class="recipe-image">
 <h3>Alu Sadheko</h3>
+</a>
 </div>
-<div class="card">
-<h3>Chicken Momo</h3>
+
+<div class="recipe-card">
+<a href="ChickenMomo.html">
+<img src="../assets/images/ChickenMomo.jpg" class="recipe-image">
+<h3>ChickenMomo</h3>
+</a>
 </div>
-<div class="card">
+
+<div class="recipe-card">
+<a href="Kheer.html">
+<img src="../assets/images/Kheer.jpg" class="recipe-image">
 <h3>Kheer</h3>
+</a>
 </div>
-<div class="card">
+
+<div class="recipe-card">
+<a href="KingCurd.html">
+<img src="../assets/images/KingCurd.jpg" class="recipe-image">
 <h3>King Curd</h3>
+</a>
 </div>
-<div class="card">
+
+<div class="recipe-card">
+<a href="Laphing.html">
+<img src="../assets/images/Laphing.jpg" class="recipe-image">
 <h3>Laphing</h3>
+</a>
 </div>
-<div class="card">
+
+<div class="recipe-card">
+<a href="MixedChatamari.html">
+<img src="../assets/images/MixedChatamari.jpg" class="recipe-image">
 <h3>Mixed Chatamari</h3>
+</a>
 </div>
-<div class="card">
-<h3>Nepali Alu Achhar </h3>
+
+<div class="recipe-card">
+<a href="NepaliAluAchhar.html">
+<img src="../assets/images/NepaliStyleAchhar.jpg" class="recipe-image">
+<h3>Nepali Alu Achhar</h3>
+</a>
 </div>
-<div class="card">
-<h3>Onion Pakoda </h3>
+
+<div class="recipe-card">
+<a href="OnionPakoda.html">
+<img src="../assets/images/OnionPakoda.jpg" class="recipe-image">
+<h3>Onion Pakoda</h3>
+</a>
 </div>
-<div class="card">
-<h3>Selroti</h3>
+
+<div class="recipe-card">
+<a href="SelRoti.html">
+<img src="../assets/images/Selroti.png" class="recipe-image">
+<h3>Sel Roti</h3>
+</a>
 </div>
-<div class="card">
-<h3>Syaphale </h3>
+
+<div class="recipe-card">
+<a href="Syaphale.html">
+<img src="../assets/images/Syaphale.jpg" class="recipe-image">
+<h3>Syaphale</h3>
+</a>
 </div>
-<div class="card">
+
+<div class="recipe-card">
+<a href="Thukpa.html">
+<img src="../assets/images/Thukpa.jpg" class="recipe-image">
 <h3>Thukpa</h3>
+</a>
 </div>
-<div class="card">
-<h3>Yomari </h3>
+
+<div class="recipe-card">
+<a href="Yomari.html">
+<img src="../assets/images/Yomari.jpg" class="recipe-image">
+<h3>Yomari</h3>
+</a>
 </div>
-</section>
 
-
+</div>
+</main>
 <footer>
-<p>© 2025 FoodieHub</p>
+    <p>&copy; 2026 Chefcraft. Created for Web Technology Coursework.</p>
 </footer>
-
-
 </body>
 </html>
